@@ -2,7 +2,7 @@ import java.util.Scanner;
 
 public class TP1 {
 
-    // Méthode pour addition
+    
     public static void addition(Scanner sc) {
         System.out.print("Entrez le premier nombre : ");
         int a = sc.nextInt();
@@ -11,7 +11,7 @@ public class TP1 {
         System.out.println("Résultat = " + (a + b));
     }
 
-    // Méthode pour multiplication
+    
     public static void multiplication(Scanner sc) {
         System.out.print("Entrez le premier nombre : ");
         int a = sc.nextInt();
@@ -20,7 +20,7 @@ public class TP1 {
         System.out.println("Résultat = " + (a * b));
     }
 
-    // Méthode pour moyenne
+    
     public static void moyenne(Scanner sc) {
         System.out.print("Combien de nombres ? ");
         int n = sc.nextInt();
@@ -32,9 +32,9 @@ public class TP1 {
         System.out.println("Moyenne = " + (somme / n));
     }
 
-    // Méthode pour trouver le plus grand
+    
     public static void max(Scanner sc) {
-        System.out.print("Combien de nombres ? ");
+        System.out.print("Combien de nombres : ");
         int n = sc.nextInt();
         int max = Integer.MIN_VALUE;
         for (int i = 1; i <= n; i++) {
@@ -50,8 +50,8 @@ public class TP1 {
         int choix;
 
         do {
-            // Affichage du menu
-            System.out.println("\n=== MENU PRINCIPAL ===");
+           
+            System.out.println("\n MENU PRINCIPAL ");
             System.out.println("1. Addition");
             System.out.println("2. Multiplication");
             System.out.println("3. Moyenne");
